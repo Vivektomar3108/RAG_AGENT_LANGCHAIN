@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Storage (vector stores and uploaded documents)
+storage/
+
+# Jupyter Notebook
+.ipynb_checkpoints
